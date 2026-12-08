@@ -1,17 +1,17 @@
 ![logo](https://github.com/Prashankm5/Prashankm5/blob/main/Banner(3).png)
 
 <h1 align="center">Hi 👋, I'm Prashank Mishra</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<h3 align="center">Junior Research Fellow (IIT Guwahati) • Robotics, Control Systems & AI/ML</h3>
 
-<img align="right" alt="coging" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=prashankm5&label=Profile%20views&color=0e75b6&style=flat" alt="prashankm5" /> </p>
 
-- 🌱 I'm currently learning **Robotics, Machine learning**
-
-- 💬 Ask me about **Python, Django, ML,Mechanical Engineering, Robotics**
-
-- 📫 How to reach me **prashankm5@gmail.com**
+- 🔬 Currently working as a **JRF (UAV LiDAR Systems)** at **IIT Guwahati** (formerly JRF at **IIT Jodhpur** on Active Structural Acoustic Control)
+- 🎯 GATE 2025 (**Data Science & AI**) Qualified | NPTEL (IISc) certified in **Drone Systems & Control** and **AI-Driven Perception, Learning & Mapping for Drones**
+- 🌱 Exploring **Robot Dynamics, Adaptive/Learning-Based Control, State Estimation, Sensor Fusion & Autonomous Navigation**
+- 💬 Ask me about **Python, MATLAB, Control Systems, FEM/Dynamics, Computer Vision, LiDAR & ML**
+- 📫 How to reach me: **prashankm5@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -26,4 +26,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=prashankm5&show_icons=true&locale=en" alt="prashankm5" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prashankm5&" alt="prashankm5" /></p> 
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prashankm5&" alt="prashankm5" /></p>
