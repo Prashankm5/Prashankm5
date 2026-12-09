@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Prashankm5/Prashankm5/blob/main/Banner%283%29.png?raw=true" alt="Prashank Mishra Banner" width="100%" />
+  <img src="https://github.com/Prashankm5/Prashankm5/blob/main/Banner(4).png?raw=true" alt="Prashank Mishra Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Prashank Mishra</h1>
