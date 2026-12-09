@@ -1,4 +1,4 @@
-![logo](https://github.com/Prashankm5/Prashankm5/blob/main/Banner(3).png)
+![logo](https://github.com/Prashankm5/Prashankm5/blob/main/Banner(4).png)
 
 <h1 align="center">Hi 👋, I'm Prashank Mishra</h1>
 <h3 align="center">Junior Research Fellow (IIT Guwahati) • Robotics, Control Systems & AI/ML</h3>
